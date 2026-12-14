@@ -11,6 +11,7 @@ import { ScatterplotBasic4 } from './week-10/ScatterplotBasic4';
 import { MapView3 } from './week-11/MapView';
 import { App } from './week-12/App';
 import { MapView4 } from './week-13/MapView';
+import { MapView5 } from './finalProject/MapView';
 
 export interface Assignment {
   id: string;
@@ -78,6 +79,11 @@ export const assignments: Assignment[] = [
     id: '13',
     name: 'Week 13',
     component: MapView4,
+  },
+  {
+    id: '14',
+    name: 'Final Project',
+    component: MapView5,
   },
 ];
 
